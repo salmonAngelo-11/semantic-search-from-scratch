@@ -78,49 +78,6 @@ README.md
 
 ----------------------------------------------------------------
 
-How It Works
-
-1. Documents are collected and cleaned.
-2. Each document is converted into a numerical embedding vector.
-3. Embeddings and metadata are stored in a custom-built vector index.
-4. User queries are converted into embeddings.
-5. Cosine similarity is used to compare the query with stored vectors.
-6. Documents are ranked and returned based on relevance.
-
-----------------------------------------------------------------
-
-Installation & Setup
-
-Clone the repository
-
-git clone https://github.com/your-username/semantic-ai-search-engine.git  
-cd semantic-ai-search-engine
-
-Install dependencies
-
-pip install -r requirements.txt
-
-Run the backend server
-
-python api/app.py
-
-Open the frontend
-
-Open frontend/index.html in a browser.
-
-----------------------------------------------------------------
-
-Demo
-
-Demo video link will be added.
-
-Sample queries:
-- effects of climate change
-- ways to reduce carbon emissions
-- AI applications in education
-
-----------------------------------------------------------------
-
 Future Improvements
 
 - Support for PDF and image OCR search
